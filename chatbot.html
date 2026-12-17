@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Career Assistant</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="chatbot.css">
+
+</head>
+
+<body>
+
+    <header>
+        <h1>🎓 AI Career Guidance Center</h1>
+        <a href="dashboard.html" class="primary-btn">Back to Dashboard</a>
+    </header>
+
+    <main class="chatbot-container">
+
+        <h2>🤖 AI Career Assistant</h2>
+        <p>Ask anything about your career, skills, jobs and interviews!</p>
+
+        <div id="chatMessages" class="chat-messages">
+            <div class="bot-message">
+                Hello! 👋 Welcome to AI Career Assistant.
+                How can I help you with your career today?
+            </div>
+        </div>
+
+        <div class="chat-input-area">
+            <input
+                type="text"
+                id="userMessage"
+                placeholder="Ask your career question..."
+            >
+
+            <button id="sendButton" onclick="sendMessage()">
+                Send
+            </button>
+        </div>
+
+    </main>
+
+    <script src="chatbot.js"></script>
+
+</body>
+</html>

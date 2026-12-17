@@ -1,0 +1,97 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>AI Career Guidance Center</h1>
+        <button onclick="logout()">Logout</button>
+    </header>
+
+    <main class="registration">
+
+        <h2 id="welcomeMessage">Welcome!</h2>
+
+        <!-- Student Profile -->
+<section>
+    <h3>👤 My Profile</h3>
+
+    <div id="studentDetails"></div>
+
+    <button type="button" id="editProfileBtn">
+        ✏️ Edit My Profile
+    </button>
+
+    <form id="editProfileForm" style="display: none; margin-top: 20px;">
+
+        <label>Full Name</label>
+        <input type="text" id="editName" required>
+
+        <label>Email Address</label>
+        <input type="email" id="editEmail" readonly>
+
+        <label>Education</label>
+        <input type="text" id="editEducation" required>
+
+        <label>Skills</label>
+        <input type="text" id="editSkills" required>
+
+        <label>Career Interest</label>
+        <input type="text" id="editInterest" required>
+
+        <label>Upload New Resume (Optional)</label>
+        <input type="file" id="editResume" accept=".pdf,application/pdf">
+
+        <button type="submit">Save Changes</button>
+        <button type="button" id="cancelEditBtn">Cancel</button>
+
+    </form>
+</section>
+
+<hr>
+        <!-- Resume -->
+        <section>
+            <h3>📄 My Resume</h3>
+            <div id="resumeDetails"></div>
+        </section>
+
+        <hr>
+
+        <!-- Career Recommendations -->
+        <section>
+            <h3>💼 Recommended Jobs</h3>
+            <div id="careerRecommendations"></div>
+        </section>
+
+        <hr>
+
+        <!-- AI Chatbot -->
+        <section class="chatbot-section">
+
+            <h2>🤖 AI Career Assistant</h2>
+<p>
+    Have any questions or doubts about your career?
+    You can ask our AI Career Assistant anytime.
+    Get instant guidance on programming, skills,
+    job opportunities, interviews and more.
+</p>
+            <a href="chatbot.html" class="primary-btn">
+                Chat With AI Assistant →
+            </a>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
